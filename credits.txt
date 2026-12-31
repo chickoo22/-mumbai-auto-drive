@@ -1,0 +1,178 @@
+CREDITS - Bazaar Meter, a Mumbai auto rickshaw drive
+=====================================================
+
+Every outside file used in this game is free to use: CC0 (public domain) or MIT.
+Format: name | author | source | licence
+
+CC0 text: https://creativecommons.org/publicdomain/zero/1.0/
+
+
+Sky
+---
+Qwantani Sunset (sky photo, edited) | Greg Zaal (photography), Jarod Guest (processing) | https://polyhaven.com/a/qwantani_sunset | CC0
+
+
+Road, trees and street furniture
+--------------------------------
+asphalt_04 | Jenelle van Heerden, Sergej Majboroda | https://polyhaven.com/a/asphalt_04 | CC0
+asphalt_02 | Rob Tuytel | https://polyhaven.com/a/asphalt_02 | CC0
+worn_asphalt | Amal Kumar | https://polyhaven.com/a/worn_asphalt | CC0
+sandy_gravel | Charlotte Baglioni | https://polyhaven.com/a/sandy_gravel | CC0
+patterned_concrete_pavers | Amal Kumar | https://polyhaven.com/a/patterned_concrete_pavers | CC0
+stone_pavers | Amal Kumar | https://polyhaven.com/a/stone_pavers | CC0
+dirty_concrete | Rob Tuytel | https://polyhaven.com/a/dirty_concrete | CC0
+floor_pavement | Dario Barresi, Charlotte Baglioni | https://polyhaven.com/a/floor_pavement | CC0
+japanese_camphor_bark | Charlotte Baglioni | https://polyhaven.com/a/japanese_camphor_bark | CC0
+chinese_hackberry_bark | Charlotte Baglioni | https://polyhaven.com/a/chinese_hackberry_bark | CC0
+palm_tree_bark | Dimitrios Savva, Rico Cilliers | https://polyhaven.com/a/palm_tree_bark | CC0
+LeafSet004 | ambientCG (Lennart Demes) | https://ambientcg.com/a/LeafSet004 | CC0
+LeafSet008 | ambientCG (Lennart Demes) | https://ambientcg.com/a/LeafSet008 | CC0
+LeafSet011 | ambientCG (Lennart Demes) | https://ambientcg.com/a/LeafSet011 | CC0
+LeafSet013 | ambientCG (Lennart Demes) | https://ambientcg.com/a/LeafSet013 | CC0
+LeafSet022 | ambientCG (Lennart Demes) | https://ambientcg.com/a/LeafSet022 | CC0
+Foliage001 | ambientCG (Lennart Demes) | https://ambientcg.com/a/Foliage001 | CC0
+ManholeCover003 | ambientCG (Lennart Demes) | https://ambientcg.com/a/ManholeCover003 | CC0
+ManholeCover011 | ambientCG (Lennart Demes) | https://ambientcg.com/a/ManholeCover011 | CC0
+Grate002 | ambientCG (Lennart Demes) | https://ambientcg.com/a/Grate002 | CC0
+
+
+Buildings
+---------
+White Plaster 02 | Rob Tuytel | https://polyhaven.com/a/white_plaster_02 | CC0
+Red Plaster Weathered | Amal Kumar | https://polyhaven.com/a/red_plaster_weathered | CC0
+White Rough Plaster | Rob Tuytel | https://polyhaven.com/a/white_rough_plaster | CC0
+Grey Plaster 02 | Rob Tuytel | https://polyhaven.com/a/grey_plaster_02 | CC0
+Damaged Plaster | Amal Kumar | https://polyhaven.com/a/damaged_plaster | CC0
+Dirty Concrete | Rob Tuytel | https://polyhaven.com/a/dirty_concrete | CC0
+Peeling Painted Wall | Dimitrios Savva | https://polyhaven.com/a/peeling_painted_wall | CC0
+Distressed Painted Planks | Rob Tuytel | https://polyhaven.com/a/distressed_painted_planks | CC0
+Wood Peeling Paint Weathered | Rob Tuytel, Dimitrios Savva | https://polyhaven.com/a/wood_peeling_paint_weathered | CC0
+Worn Corrugated Iron | Jenelle van Heerden, Dimitrios Savva | https://polyhaven.com/a/worn_corrugated_iron | CC0
+Clay Roof Tiles 02 | Amal Kumar | https://polyhaven.com/a/clay_roof_tiles_02 | CC0
+Rusty Metal 04 | Amal Kumar | https://polyhaven.com/a/rusty_metal_04 | CC0
+Terry Cloth | colormass, Rico Cilliers | https://polyhaven.com/a/terry_cloth | CC0
+Blue Plaster Weathered | Amal Kumar | https://polyhaven.com/a/blue_plaster_weathered | CC0
+
+
+Shops and stalls
+----------------
+Bamboo Veneer (texture) | Jenelle van Heerden | https://polyhaven.com/a/bamboo_veneer | CC0
+Bananas (model) | Alexander Shulha | https://polyhaven.com/a/bananas | CC0
+Barber Shop Chair 01 (model) | Fernando Quinn | https://polyhaven.com/a/BarberShopChair_01 | CC0
+Barrel 03 (model) | Serhii Khromov | https://polyhaven.com/a/barrel_03 | CC0
+Blue Metal Plate (texture) | Rob Tuytel | https://polyhaven.com/a/blue_metal_plate | CC0
+Blue Painted Planks (texture) | Rob Tuytel | https://polyhaven.com/a/blue_painted_planks | CC0
+Boombox (model) | Thomas Paul Mouilleron | https://polyhaven.com/a/boombox | CC0
+Brass Pot 01 (model) | Rico Cilliers | https://polyhaven.com/a/brass_pot_01 | CC0
+Brass Pot 02 (model) | Rico Cilliers | https://polyhaven.com/a/brass_pot_02 | CC0
+Cardboard Box 01 (model) | Rahul Chaudhary | https://polyhaven.com/a/cardboard_box_01 | CC0
+Ceiling Fan (model) | Ulan Cabanilla | https://polyhaven.com/a/ceiling_fan | CC0
+Cement Bag (model) | PierreB3D | https://polyhaven.com/a/cement_bag | CC0
+Ceramic Pot (model) | Aron Łyczek | https://polyhaven.com/a/ceramic_pot | CC0
+Cleaner Tin 01 (model) | Tom Phillips | https://polyhaven.com/a/cleaner_tin_01 | CC0
+Corrugated Iron 02 (texture) | Jenelle van Heerden, Sergej Majboroda | https://polyhaven.com/a/corrugated_iron_02 | CC0
+Cotton Jersey (texture) | colormass, Rico Cilliers | https://polyhaven.com/a/cotton_jersey | CC0
+Fabric Pattern 05 (texture) | Rob Tuytel | https://polyhaven.com/a/fabric_pattern_05 | CC0
+Fabric Pattern 07 (texture) | Rob Tuytel | https://polyhaven.com/a/fabric_pattern_07 | CC0
+Floor Tiles 06 (texture) | Rob Tuytel | https://polyhaven.com/a/floor_tiles_06 | CC0
+Floral Jacquard (texture) | colormass, Rico Cilliers | https://polyhaven.com/a/floral_jacquard | CC0
+Food Apple 01 (model) | Oliver Harries | https://polyhaven.com/a/food_apple_01 | CC0
+Food Lime 01 (model) | Oliver Harries | https://polyhaven.com/a/food_lime_01 | CC0
+Food Pomegranate 01 (model) | Oliver Harries | https://polyhaven.com/a/food_pomegranate_01 | CC0
+Hessian 230 (texture) | colormass, Rico Cilliers | https://polyhaven.com/a/hessian_230 | CC0
+Metal Stool 02 (model) | Ulan Cabanilla | https://polyhaven.com/a/metal_stool_02 | CC0
+Multi Cleaner Bottle (model) | James Ray Cock | https://polyhaven.com/a/multi_cleaner_bottle | CC0
+Oil Tin (model) | Niklas | https://polyhaven.com/a/oil_tin | CC0
+Pears Asian 01 (model) | Amal Kumar | https://polyhaven.com/a/food_pears_asian_01 | CC0
+Plastered Wall 04 (texture) | Rob Tuytel | https://polyhaven.com/a/plastered_wall_04 | CC0
+Plastic Bottle Gallon (model) | Rahul Chaudhary | https://polyhaven.com/a/plastic_bottle_gallon | CC0
+Plastic Crate 02 (model) | Fabi_G | https://polyhaven.com/a/plastic_crate_02 | CC0
+Plastic Crate 03 (model) | Pacific Penguin | https://polyhaven.com/a/plastic_crate_03 | CC0
+Plastic Jerrycan (model) | Ulan Cabanilla | https://polyhaven.com/a/plastic_jerrycan | CC0
+Plastic Monobloc Chair 01 (model) | Kuutti Siitonen | https://polyhaven.com/a/plastic_monobloc_chair_01 | CC0
+Plywood (texture) | Rob Tuytel | https://polyhaven.com/a/plywood | CC0
+Pot Enamel 01 (model) | Kuutti Siitonen | https://polyhaven.com/a/pot_enamel_01 | CC0
+Propane Tank (model) | Slinc | https://polyhaven.com/a/propane_tank | CC0
+Quatrefoil Jacquard Fabric (texture) | colormass, Rico Cilliers | https://polyhaven.com/a/quatrefoil_jacquard_fabric | CC0
+Rubber Duck Toy (model) | Plat251 | https://polyhaven.com/a/rubber_duck_toy | CC0
+Rusty Corrugated Iron (texture) | Charlotte Baglioni | https://polyhaven.com/a/rusty_corrugated_iron | CC0
+Rusty Metal 02 (texture) | Rob Tuytel | https://polyhaven.com/a/rusty_metal_02 | CC0
+Rusty Painted Metal (texture) | Amal Kumar | https://polyhaven.com/a/rusty_painted_metal | CC0
+Spray Paint Bottles (model) | James Ray Cock | https://polyhaven.com/a/spray_paint_bottles | CC0
+Square Tiled Wall (texture) | Charlotte Baglioni | https://polyhaven.com/a/square_tiled_wall | CC0
+Sweet Potato (model) | Jan Martens | https://polyhaven.com/a/sweet_potato | CC0
+Vintage Electric Kettle (model) | SV Garip | https://polyhaven.com/a/vintage_electric_kettle | CC0
+Wall Clock (model) | PierreB3D | https://polyhaven.com/a/wall_clock | CC0
+Weathered Planks (texture) | Dario Barresi, Dimitrios Savva | https://polyhaven.com/a/weathered_planks | CC0
+Wicker Basket 01 (model) | Kuutti Siitonen | https://polyhaven.com/a/wicker_basket_01 | CC0
+Wicker Basket 02 (model) | Kuutti Siitonen | https://polyhaven.com/a/wicker_basket_02 | CC0
+Wood Planks Grey (texture) | Rob Tuytel | https://polyhaven.com/a/wood_planks_grey | CC0
+Wood Table Worn (texture) | Dimitrios Savva, Rico Cilliers | https://polyhaven.com/a/wood_table_worn | CC0
+Wooden Crate 01 (model) | James Ray Cock | https://polyhaven.com/a/wooden_crate_01 | CC0
+Yellow Onion (model) | Kuutti Siitonen | https://polyhaven.com/a/yellow_onion | CC0
+
+
+Auto rickshaw
+-------------
+Leather037 (rexine grain normal map) | ambientCG (Lennart Demes) | https://ambientcg.com/view?id=Leather037 | CC0 1.0
+PaintedMetal002 (paint chips and scratches mask) | ambientCG (Lennart Demes) | https://ambientcg.com/view?id=PaintedMetal002 | CC0 1.0
+SurfaceImperfections017 (dust mask) | ambientCG (Lennart Demes) | https://ambientcg.com/view?id=SurfaceImperfections017 | CC0 1.0
+Auto lettering, plates and noise | made for this game in code (tools/auto_tex.mjs)
+
+
+Driver's seat
+-------------
+PaintedMetal006 (edited) | ambientCG (Lennart Demes) | https://ambientcg.com/view?id=PaintedMetal006 | CC0 1.0
+Leather037 (normal map, edited) | ambientCG (Lennart Demes) | https://ambientcg.com/view?id=Leather037 | CC0 1.0
+Rubber004 | ambientCG (Lennart Demes) | https://ambientcg.com/view?id=Rubber004 | CC0 1.0
+Fabric061 (normal map) | ambientCG (Lennart Demes) | https://ambientcg.com/view?id=Fabric061 | CC0 1.0
+Metal032 (roughness map) | ambientCG (Lennart Demes) | https://ambientcg.com/view?id=Metal032 | CC0 1.0
+All other cockpit textures (labels, dial, stickers, dirt, cracks) | made for this game | - | own work
+
+
+People and animals
+------------------
+Microsoft Rocketbox Avatar Library | Microsoft Corporation | https://github.com/microsoft/Microsoft-Rocketbox | MIT
+  Avatars: Male_Adult_05, 08, 11, 14, 15; Business_Male_04, 06; Wood_Male_01; Female_Adult_02, 06, 08, 09, 10, 11, 15, 17 (retoned, retinted, simplified; cloth added in code)
+  Animals: Cow_Brown_01 (reshaped to a humped zebu, recoloured), Dog_GermanShepard_01 (recoloured), Goat_Brown_01
+  Animations: walk, idle, talk, listen, phone, sit, work, crouch clips from all_animations_max_motextr_static and _xy (trimmed, resampled)
+Saris, lungis, kurtas, dupattas, turban, topi, baskets, bags, tiffin, helmets, stools, pigeons, crows, kites | made in code for this project | - | own work
+
+
+Made for this game in code
+--------------------------
+Buses, trucks, cars, motorcycles, scooters, the auto rickshaw, buildings, shopfronts, shop boards, pigeons, wires, awnings and all sounds.
+All shop names, slogans and number plates are invented.
+
+
+Software inside index.html
+--------------------------
+three.js r180 | three.js authors | https://github.com/mrdoob/three.js | MIT
+meshoptimizer (decoder) | Arseny Kapoulkine | https://github.com/zeux/meshoptimizer | MIT
+
+
+MIT licence notices
+-------------------
+Microsoft Rocketbox Avatar Library: Copyright (c) 2020 Microsoft
+three.js: Copyright © 2010-2025 three.js authors
+meshoptimizer: Copyright (c) 2016-2026 Arseny Kapoulkine
+
+The MIT License, which applies to the three works above:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
